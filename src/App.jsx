@@ -1,4 +1,5 @@
 import './App.css'
+import Batsman from './Batsman'
 import Counter from './Counter'
 
 function App() {
@@ -15,7 +16,8 @@ alert(newNum)
 }
   return (
     <>
-    <h1>Vite + React</h1>
+    <h3>Vite + React</h3>
+    <Batsman></Batsman>
     <Counter></Counter>
     {/* <button onClick={handleclick()}>click me</button> */}
     <button onClick={handleclick2}>click me</button>
